@@ -3,7 +3,7 @@
   color: white;
   border-top: 20px solid var(--secondary-color);
   /* Extra room on top clears the ribbon, which hangs 50px into the footer. */
-  padding: var(--space-3xl) 0 var(--space-2xl);
+  padding: calc(50px + var(--space-xl)) 0 var(--space-2xl);
   position: relative;
   display: flex;
   align-items: center;
@@ -17,7 +17,7 @@
   background-color: var(--primary-color);
   position: absolute;
   top: -22px;
-  left: 50vw;
+  left: 50%;
   margin-left: -50px;
 }
 .footer::after {
@@ -31,7 +31,7 @@
   width: 200px;
   position: absolute;
   top: -50px;
-  left: 50vw;
+  left: 50%;
   margin-left: -100px;
 }
 

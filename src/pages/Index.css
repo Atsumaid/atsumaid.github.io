@@ -2,17 +2,27 @@
   background-image: url("../assets/scallop_bg.svg");
   background-color: white;
   background-repeat: no-repeat;
+  background-position: top center;
   background-size: 100% auto;
-  border-top: 1px solid var(--primary-color);
+  /* Keeps the logo's top margin inside the hero. */
+  display: flow-root;
   text-align: center;
 }
 
 .hero-title {
   font-size: 5rem;
-  /* Centers the 250px logo in the first screen, below the navbar. */
-  margin: max(var(--space-3xl), calc(50vh - 150px)) 0 var(--space-2xl);
+  /* Centers the 250px logo in the first screen, below the navbar. The 25vw cap
+     keeps it near the scallops, which shrink with the width, on tall screens. */
+  margin: max(96px, min(50vh - 150px, 25vw)) 0 var(--space-2xl);
   line-height: 0;
   font-style: italic;
+}
+
+.hero-title img {
+  /* 62vw matches the logo's share of the frill on desktop, so it keeps clear
+     of the scallops on narrow screens. */
+  width: min(100%, 794px, 62vw);
+  height: auto;
 }
 
 .hero-container {
@@ -21,6 +31,11 @@
 
 .hero-intro {
   gap: var(--space-2xl);
+}
+
+.hero-intro .polaroid {
+  flex-shrink: 0;
+  max-width: 55%;
 }
 
 .features {
@@ -32,6 +47,7 @@
 
 .features .column {
   flex: 1;
+  min-width: 0;
   gap: var(--space-md);
 }
 
@@ -103,4 +119,37 @@
   border-bottom: 1px solid var(--primary-color);
   /* Extra room at the bottom clears the footer ribbon, which rises 50px. */
   padding: var(--space-3xl) 0 calc(var(--space-3xl) + 50px);
+}
+
+@media (max-width: 768px) {
+  /* The square logo, swapped in at this width, is ~3x taller per pixel wide. */
+  .hero-title img {
+    width: min(62vw, 300px);
+  }
+  /* Sits the square logo just below the frill. The frill scales with the
+     screen width, so the gap does too: 33vw is 130px on a 393px iPhone 16. */
+  .hero-title {
+    margin-top: 33vw;
+  }
+  .hero-intro,
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero-intro {
+    gap: var(--space-xl);
+  }
+  .hero-intro .polaroid {
+    max-width: 100%;
+  }
+  .features {
+    gap: var(--space-2xl);
+  }
+  .features .column {
+    flex: none;
+    width: 100%;
+  }
+  .features .column p {
+    max-width: 320px;
+  }
 }

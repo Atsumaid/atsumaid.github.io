@@ -12,6 +12,19 @@
   --space-xl: 48px;
   --space-2xl: 64px;
   --space-3xl: 96px;
+
+  /* Minimum space between content and the edge of the screen. */
+  --gutter: 32px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+    --space-3xl: 64px;
+    --gutter: 16px;
+  }
 }
 
 body,
@@ -22,7 +35,11 @@ html {
   font-style: normal;
   line-height: 1.6;
   background: #fff0f5;
-  min-width: 980px;
+}
+
+#root {
+  /* Tilted and hover-scaled polaroids can poke past the edge of small screens. */
+  overflow-x: clip;
 }
 
 a {
@@ -53,7 +70,7 @@ p:last-child {
 }
 
 h2.header {
-  font-size: 3em;
+  font-size: clamp(2rem, 6vw, 3rem);
   margin-bottom: var(--space-xl);
 }
 
@@ -73,7 +90,8 @@ h2.header {
 }
 
 .section {
-  width: 980px;
+  width: calc(100% - 2 * var(--gutter));
+  max-width: 980px;
   margin: 0 auto;
 }
 

@@ -12,6 +12,9 @@
 }
 .navbar ul li {
   list-style-type: none;
+  /* Keeps the navbar's height a multiple of 8px, which is a whole number of
+     device pixels on phones too. Otherwise a pale line shows below it. */
+  line-height: 24px;
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
   font-weight: bold;
@@ -20,4 +23,20 @@
 
 .navbar ul li a {
   color: white;
+}
+
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 var(--space-sm);
+    padding: 0 var(--space-xs);
+  }
+  .navbar ul li {
+    font-size: 0.875rem;
+  }
+  .navbar ul li a {
+    display: block;
+    padding: 12px 0;
+  }
 }

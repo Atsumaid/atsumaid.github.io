@@ -1,9 +1,11 @@
 import "./Index.css";
 import heroImg from "../assets/hero.png";
 import logoImg from "../assets/logo.svg";
+import logoSquareImg from "../assets/logo_square.svg";
 import performancesImg from "../assets/img/performances.png";
 import gamesImg from "../assets/img/games.png";
 import refreshmentsImg from "../assets/img/refreshments.png";
+import stampcardImg from "../assets/img/stampcard.png"
 import { Polaroid } from "../components/Polaroid";
 import { Card } from "../components/Card";
 
@@ -18,7 +20,10 @@ export const Index = () => {
       <div className="hero">
         <div className="hero-container section">
           <div className="hero-title">
-            <img src={logoImg} height="250" />
+            <picture>
+              <source media="(max-width: 768px)" srcSet={logoSquareImg} />
+              <img src={logoImg} height="250" alt="Atsumaid" />
+            </picture>
           </div>
 
           <div className="row hero-intro">
@@ -85,6 +90,7 @@ export const Index = () => {
         <div className="story">
           <h2 className="header">Our Story</h2>
           <div className="story-body">
+            <img src={stampcardImg} width={400} />
             <p>
               In 2007, FanimeCon was among the first anime conventions to
               feature a maid cafe in their programming. Fanimaid Cafe was a

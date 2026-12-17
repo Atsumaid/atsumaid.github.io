@@ -19,7 +19,7 @@ export const Card = ({
       )}
       <div className="card-body">
         {title && <h3>{title}</h3>}
-        {children}
+        <div className="card-text">{children}</div>
       </div>
     </div>
   );

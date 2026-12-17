@@ -1,7 +1,8 @@
 .card {
   background: #fff0f5;
   box-sizing: border-box;
-  width: 980px;
+  width: calc(100% - 2 * var(--gutter));
+  max-width: 980px;
   margin: 0 auto;
   border-radius: 10px;
   padding: var(--space-lg);
@@ -37,4 +38,39 @@
 .card-thumbnail img {
   display: block;
   width: 100%;
+}
+
+/* Once the card is narrower than full width, wrap titles instead of truncating. */
+@media (max-width: 1043px) {
+  .card h3 {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Spacing grows as things get less related: title → photo (xs), photo →
+     text (sm), card → card (md). Padding matches the page gutter. */
+  .card {
+    flex-direction: column;
+    gap: 0;
+    padding: var(--space-sm);
+  }
+  /* Flatten the body so the title, photo and text stack as siblings, with the
+     title above the photo. */
+  .card-body {
+    display: contents;
+  }
+  .card h3 {
+    order: -1;
+    margin-bottom: var(--space-sm);
+  }
+  /* The title captions the photo, so keep them close. */
+  .card-thumbnail + .card-body h3 {
+    margin-bottom: var(--space-xs);
+  }
+  .card-thumbnail {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto var(--space-sm);
+  }
 }

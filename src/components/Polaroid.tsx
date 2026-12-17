@@ -37,32 +37,32 @@ export const Polaroid = ({
   const size = getImageSize({ orientation, height, width });
 
   // The thick edge of the frame is at the bottom, or on the right in landscape.
-  const framePadding: CSSProperties =
-    orientation === "portrait"
-      ? {
-          padding: `${size.width * 0.075}px`,
-          paddingBottom: `${size.height * 0.25}px`,
-        }
-      : {
-          padding: `${size.height * 0.075}px`,
-          paddingRight: `${size.width * 0.25}px`,
-        };
+  const isPortrait = orientation === "portrait";
+  const border = (isPortrait ? size.width : size.height) * 0.075;
+  const right = isPortrait ? border : size.width * 0.25;
+  const bottom = isPortrait ? size.height * 0.25 : border;
+  const frameWidth = border + size.width + right;
+  const frameHeight = border + size.height + bottom;
 
   const frameStyle: CSSProperties = {
     background: "#FBFBFB",
     borderRadius: "5px",
-    ...framePadding,
+    width: `${frameWidth}px`,
+    aspectRatio: `${frameWidth} / ${frameHeight}`,
     transform: `rotate(${tilt}deg)`,
   };
 
+  // Placed in percentages so the photo scales with the frame on small screens.
   const imageStyle: CSSProperties = {
     backgroundImage: `url(${src})`,
     backgroundSize: "cover",
     backgroundPosition: "center",
     boxShadow: "inset #00000050 2px 2px 6px 0",
-    flexShrink: "0",
-    height: `${size.height}px`,
-    width: `${size.width}px`,
+    position: "absolute",
+    left: `${(border / frameWidth) * 100}%`,
+    top: `${(border / frameHeight) * 100}%`,
+    width: `${(size.width / frameWidth) * 100}%`,
+    height: `${(size.height / frameHeight) * 100}%`,
   };
 
   return (
