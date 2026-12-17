@@ -21,7 +21,7 @@ export const Index = () => {
             <img src={logoImg} height="250" />
           </div>
 
-          <div className="row">
+          <div className="row hero-intro">
             <Polaroid src={heroImg} width={400} orientation="landscape" />
             <div>
               <p>
@@ -49,12 +49,12 @@ export const Index = () => {
         </div>
       </div>
       <div className="section">
-        <div className="row">
+        <div className="row features">
           <div className="column">
             <h2>Performances</h2>
             <Polaroid
               src={performancesImg}
-              height={200}
+              height={180}
               orientation="landscape"
             />
             <p className="center">
@@ -63,7 +63,7 @@ export const Index = () => {
           </div>
           <div className="column">
             <h2>Games</h2>
-            <Polaroid src={gamesImg} height={200} orientation="landscape" />
+            <Polaroid src={gamesImg} height={180} orientation="landscape" />
             <p className="center">
               Chat about your favorite anime or play games with maids at your
               table!
@@ -73,7 +73,7 @@ export const Index = () => {
             <h2>Refreshments</h2>
             <Polaroid
               src={refreshmentsImg}
-              height={200}
+              height={180}
               orientation="landscape"
             />
             <p className="center">
@@ -82,9 +82,9 @@ export const Index = () => {
             </p>
           </div>
         </div>
-        <h2 className="header">Our Story</h2>
-        <div className="row">
-          <div>
+        <div className="story">
+          <h2 className="header">Our Story</h2>
+          <div className="story-body">
             <p>
               In 2007, FanimeCon was among the first anime conventions to
               feature a maid cafe in their programming. Fanimaid Cafe was a

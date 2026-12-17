@@ -2,15 +2,16 @@
   position: sticky;
   top: 0px;
   background: var(--primary-color);
-  padding: 1px;
   z-index: 10;
 }
 .navbar ul {
   display: flex;
+  gap: var(--space-lg);
+  margin: 0;
+  padding: var(--space-sm) var(--space-lg);
 }
 .navbar ul li {
   list-style-type: none;
-  margin-right: 16px;
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
   font-weight: bold;

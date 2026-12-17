@@ -1,12 +1,17 @@
 .card {
   background: #fff0f5;
+  box-sizing: border-box;
   width: 980px;
-  margin: 1em auto;
+  margin: 0 auto;
   border-radius: 10px;
-  padding: 2rem;
+  padding: var(--space-lg);
   display: flex;
-  gap: 1em;
+  gap: var(--space-lg);
   align-items: stretch;
+}
+
+.card + .card {
+  margin-top: var(--space-md);
 }
 
 .card h3 {
@@ -14,12 +19,12 @@
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  width: 700px;
-  margin: 0 auto;
-  margin-bottom: 1rem;
+  margin-bottom: var(--space-sm);
 }
 
 .card-body {
+  flex: 1;
+  min-width: 0;
   display: flex;
   flex-flow: column;
   justify-content: center;
@@ -30,5 +35,6 @@
   flex-shrink: 0;
 }
 .card-thumbnail img {
+  display: block;
   width: 100%;
 }
