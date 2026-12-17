@@ -1,5 +1,5 @@
-@import url("https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@100;400;700;800&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&display=swap");
 
 :root {
   --primary-color: #ebb2d2;
@@ -9,7 +9,9 @@
 body,
 html {
   margin: 0;
-  font-family: "LINE Seed JP", sans-serif;
+  font-family: "Parkinsans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
   background: #fff0f5;
   min-width: 980px;
 }
