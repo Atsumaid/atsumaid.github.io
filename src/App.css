@@ -3,7 +3,7 @@
 
 :root {
   --primary-color: #ebb2d2;
-  --secondary-color: #D94296;
+  --secondary-color: #d94296;
 }
 
 body,
@@ -33,13 +33,9 @@ h2 {
 }
 
 h2.header {
-    font-size: 3em;
-    padding: 1em 0;
-    margin: 0;
-}
-
-.rounded {
-  border-radius: 16px;
+  font-size: 3em;
+  padding: 1em 0;
+  margin: 0;
 }
 
 .row {
@@ -48,6 +44,13 @@ h2.header {
   justify-content: stretch;
   align-items: center;
   gap: 20px;
+}
+
+.column {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  justify-content: start;
 }
 
 .section {

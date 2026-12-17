@@ -1,12 +1,15 @@
-// import { Carousel } from "../components/Carousel";
 import "./Index.css";
 import heroImg from "../assets/hero.png";
 import logoImg from "../assets/logo.svg";
-import performancesImg from "../assets/img/image.png";
-import gamesImg from "../assets/img/image copy.png";
-import foodImg from "../assets/img/image copy 2.png";
+import performancesImg from "../assets/img/performances.png";
+import gamesImg from "../assets/img/games.png";
+import refreshmentsImg from "../assets/img/refreshments.png";
 import { Polaroid } from "../components/Polaroid";
 import { Card } from "../components/Card";
+
+// TODO: replace with real announcements.
+const PLACEHOLDER_TEXT =
+  "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.";
 
 export const Index = () => {
   const message = "❤ お帰りなさいませ、ご主人様、お嬢様！";
@@ -20,7 +23,6 @@ export const Index = () => {
 
           <div className="row">
             <Polaroid src={heroImg} width={400} orientation="landscape" />
-            {/* <img src={heroImg} className="rounded" width="480" /> */}
             <div>
               <p>
                 Atsumare Maid Cafe is a continuation of the Bay Area’s oldest
@@ -46,7 +48,7 @@ export const Index = () => {
           </h2>
         </div>
       </div>
-      <div className="about section">
+      <div className="section">
         <div className="row">
           <div className="column">
             <h2>Performances</h2>
@@ -55,7 +57,6 @@ export const Index = () => {
               height={200}
               orientation="landscape"
             />
-            {/* <img src={performancesImg} className="rounded" height={200} /> */}
             <p className="center">
               Cheer on your maids in their jpop idol performances!
             </p>
@@ -63,7 +64,6 @@ export const Index = () => {
           <div className="column">
             <h2>Games</h2>
             <Polaroid src={gamesImg} height={200} orientation="landscape" />
-            {/* <img src={gamesImg} className="rounded" height={200} /> */}
             <p className="center">
               Chat about your favorite anime or play games with maids at your
               table!
@@ -71,8 +71,11 @@ export const Index = () => {
           </div>
           <div className="column">
             <h2>Refreshments</h2>
-            <Polaroid src={foodImg} height={200} orientation="landscape" />
-            {/* <img src={foodImg} className="rounded" height={200} /> */}
+            <Polaroid
+              src={refreshmentsImg}
+              height={200}
+              orientation="landscape"
+            />
             <p className="center">
               Delicious food and drinks taste even better with our moe
               enchantment!
@@ -98,58 +101,24 @@ export const Index = () => {
         </div>
       </div>
       <div className="announcements-container">
-        <div className="announcements-section">
+        <div>
           <h2 className="header">Announcements</h2>
-          <Card>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-            aliquip ex ea commodo consequat. Duis aute irure dolor in
-            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-            culpa qui officia deserunt mollit anim id est laborum.
-          </Card>
+          <Card>{PLACEHOLDER_TEXT}</Card>
           <Card title="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-            aliquip ex ea commodo consequat. Duis aute irure dolor in
-            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-            culpa qui officia deserunt mollit anim id est laborum.
+            {PLACEHOLDER_TEXT}
           </Card>
           <Card
             title="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua."
           >
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-            aliquip ex ea commodo consequat. Duis aute irure dolor in
-            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-            culpa qui officia deserunt mollit anim id est laborum.
+            {PLACEHOLDER_TEXT}
           </Card>
-          <Card thumbnail={heroImg}>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-            aliquip ex ea commodo consequat. Duis aute irure dolor in
-            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-            culpa qui officia deserunt mollit anim id est laborum.
-          </Card>
+          <Card thumbnail={heroImg}>{PLACEHOLDER_TEXT}</Card>
           <Card
             title="Lorem ipsum dolor sit amet, consectetur adipiscing elit"
             thumbnail={heroImg}
           >
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-            aliquip ex ea commodo consequat. Duis aute irure dolor in
-            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-            culpa qui officia deserunt mollit anim id est laborum.
+            {PLACEHOLDER_TEXT}
             <br />
             <br />
             Sed ut perspiciatis unde omnis iste natus error sit voluptatem
@@ -187,13 +156,7 @@ export const Index = () => {
             eiusmod tempor incididunt ut labore et dolore magna aliqua."
             thumbnail={heroImg}
           >
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-            aliquip ex ea commodo consequat. Duis aute irure dolor in
-            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-            culpa qui officia deserunt mollit anim id est laborum.
+            {PLACEHOLDER_TEXT}
           </Card>
         </div>
       </div>

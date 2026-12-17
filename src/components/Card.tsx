@@ -13,10 +13,6 @@ export const Card = ({
   return (
     <div className="card">
       {thumbnail && (
-        //   <div
-        //     style={{ backgroundImage: `url('${thumbnail}')` }}
-        //     className="card-thumbnail"
-        //   />
         <div className="card-thumbnail">
           <img src={thumbnail} />
         </div>
