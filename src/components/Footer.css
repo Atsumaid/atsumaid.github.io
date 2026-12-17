@@ -1,0 +1,35 @@
+.footer {
+  background-color: var(--primary-color);
+  color: white;
+  border-top: 20px solid var(--secondary-color);
+  min-height: 300px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.footer::before {
+    content: '';
+    display: block;
+    height: 25px;
+    width: 100px;
+    background-color: var(--primary-color);
+    position: absolute;
+    top: -22px;
+    left: 50vw;
+    margin-left: -50px;
+}
+.footer::after {
+    content: '';
+    display: block;
+    background-image: url('../assets/ribbon.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100px;
+    width: 200px;
+    position: absolute;
+    top: -50px;
+    left: 50vw;
+    margin-left: -100px;
+}

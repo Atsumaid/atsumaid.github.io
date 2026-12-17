@@ -1,0 +1,21 @@
+.polaroid {
+  scale: 1;
+  box-shadow: #00000050 2px 2px 6px 0px;
+  transition: all 0.5s ease-in-out;
+}
+
+@keyframes wobble {
+  from {
+    transform: rotate(-1deg);
+  }
+  to {
+    transform: rotate(1deg);
+  }
+}
+.polaroid:hover {
+  cursor: pointer;
+  animation: wobble 1s ease-in-out infinite alternate;
+  scale: 1.1;
+  box-shadow: #00000050 4px 4px 12px 0px;
+  z-index: 9;
+}

@@ -1,0 +1,86 @@
+.hero {
+  background-image: url("../assets/scallop_bg.svg");
+  background-color: white;
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  border-top: 1px solid var(--primary-color);
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 5rem;
+  margin: 100px;
+  margin-top: calc(50vh - 125px - 25px);
+  font-style: italic;
+}
+
+.hero-container {
+  padding-bottom: 100px;
+}
+
+@keyframes marquee {
+  0% {
+    background-color: var(--primary-color);
+  }
+  33% {
+    background-color: #d6b2eb;
+  }
+  66% {
+    background-color: #b2d6eb;
+  }
+  100% {
+    background-color: var(--primary-color);
+  }
+}
+
+@keyframes marq {
+  0% {
+    transform: translateX(0px);
+  }
+  100% {
+    transform: translateX(-461px);
+  }
+}
+
+.marquee-background {
+  animation: marquee 10s infinite;
+  background-image: url('../assets/img/pixel.svg');
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.marquee-container {
+  width: max-content;
+  margin: auto;
+  overflow: hidden;
+}
+
+.marquee-scroll {
+  color: white;
+  display: flex;
+  flex-shrink: 0;
+  width: max-content;
+  margin-right: -463px;
+  animation-name: marq;
+  animation-duration: 10s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+.marquee-scroll:hover {
+  animation-play-state: paused;
+}
+
+.announcements-container {
+  background-image: url("../assets/announcements_bg.png");
+  border-bottom: 1px solid var(--primary-color);
+  padding-bottom: 5rem;
+}
+
+.column {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  justify-content: start;
+}

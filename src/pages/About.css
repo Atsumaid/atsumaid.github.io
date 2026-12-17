@@ -1,0 +1,8 @@
+.about--divider {
+  height: 12px;
+  background-image:
+    radial-gradient(circle at 10px 5px, white 2px, transparent 2.5px),
+    radial-gradient(circle at 10px 0, hotpink 10px, transparent 10px);
+  background-size: 20px 12px;
+  background-repeat: repeat-x;
+}
