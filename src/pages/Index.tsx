@@ -5,7 +5,7 @@ import logoSquareImg from "../assets/logo_square.svg";
 import performancesImg from "../assets/img/performances.png";
 import gamesImg from "../assets/img/games.png";
 import refreshmentsImg from "../assets/img/refreshments.png";
-import stampcardImg from "../assets/img/stampcard.png"
+import stampcardImg from "../assets/img/stampcard.png";
 import { Polaroid } from "../components/Polaroid";
 import { Card } from "../components/Card";
 
@@ -89,20 +89,27 @@ export const Index = () => {
         </div>
         <div className="story">
           <h2 className="header">Our Story</h2>
-          <div className="story-body">
-            <img src={stampcardImg} width={400} />
-            <p>
-              In 2007, FanimeCon was among the first anime conventions to
-              feature a maid cafe in their programming. Fanimaid Cafe was a
-              pioneer for Akiba maid culture in the west, and grew to a staff of
-              100 maids over nearly two decades of operation.
-            </p>
-            <p>
-              Founded by the former Fanimaids, Atsumare Maid Cafe is the next
-              chapter in Fanimaid’s story. For our 20th anniversary year, we
-              celebrate our history as well as our future as we launch this
-              brand new, independently owned and operated popup cafe.
-            </p>
+          <div className="row story-body">
+            <div>
+              <p>
+                In 2007, FanimeCon was among the first anime conventions to
+                feature a maid cafe in their programming. Fanimaid Cafe was a
+                pioneer for Akiba maid culture in the west, and grew to a staff
+                of 100 maids over nearly two decades of operation.
+              </p>
+              <p>
+                Founded by the former Fanimaids, Atsumare Maid Cafe is the next
+                chapter in Fanimaid’s story. For our 20th anniversary year, we
+                celebrate our history as well as our future as we launch this
+                brand new, independently owned and operated popup cafe.
+              </p>
+            </div>
+            <img
+              className="polaroid stampcard"
+              src={stampcardImg}
+              width={400}
+              alt="Stamp card reading “Thank you for 20 years!” with a stamp for every year from 2007 to 2027"
+            />
           </div>
         </div>
       </div>

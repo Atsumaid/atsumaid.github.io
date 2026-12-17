@@ -56,8 +56,16 @@
 }
 
 .story-body {
-  max-width: 720px;
-  margin: 0 auto;
+  gap: var(--space-2xl);
+}
+
+/* Hover, shadow and wobble come from .polaroid. The extra class here outranks
+   its max-width, as Polaroid.css loads after this file. */
+.story-body .stampcard {
+  flex-shrink: 0;
+  max-width: 45%;
+  height: auto;
+  rotate: 2deg;
 }
 
 @keyframes marquee-color {
@@ -132,6 +140,7 @@
     margin-top: 33vw;
   }
   .hero-intro,
+  .story-body,
   .features {
     flex-direction: column;
     align-items: center;
@@ -139,8 +148,14 @@
   .hero-intro {
     gap: var(--space-xl);
   }
-  .hero-intro .polaroid {
-    max-width: 100%;
+  /* Matches the features polaroids' frame: a 180px-tall landscape photo is
+     225px wide, plus 13.5px and 56.25px of frame on either side. */
+  .hero-intro .polaroid,
+  .story-body .stampcard {
+    max-width: min(295px, 100%);
+  }
+  .story-body {
+    gap: var(--space-xl);
   }
   .features {
     gap: var(--space-2xl);
