@@ -9,10 +9,6 @@ import stampcardImg from "../assets/img/stampcard.webp";
 import { Polaroid } from "../components/Polaroid";
 import { Card } from "../components/Card";
 
-// TODO: replace with real announcements.
-const PLACEHOLDER_TEXT =
-  "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.";
-
 export const Index = () => {
   const message = "❤ お帰りなさいませ、ご主人様、お嬢様！";
   return (
@@ -116,60 +112,39 @@ export const Index = () => {
       <div className="announcements-container">
         <div>
           <h2 className="header">Announcements</h2>
-          <Card>{PLACEHOLDER_TEXT}</Card>
-          <Card title="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
-            {PLACEHOLDER_TEXT}
-          </Card>
-          <Card
-            title="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua."
-          >
-            {PLACEHOLDER_TEXT}
-          </Card>
-          <Card thumbnail={heroImg}>{PLACEHOLDER_TEXT}</Card>
-          <Card
-            title="Lorem ipsum dolor sit amet, consectetur adipiscing elit"
-            thumbnail={heroImg}
-          >
-            {PLACEHOLDER_TEXT}
-            <br />
-            <br />
-            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-            accusantium doloremque laudantium, totam rem aperiam, eaque ipsa
-            quae ab illo inventore veritatis et quasi architecto beatae vitae
-            dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit
-            aspernatur aut odit aut fugit, sed quia consequuntur magni dolores
-            eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est,
-            qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit,
-            sed quia non numquam eius modi tempora incidunt ut labore et dolore
-            magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis
-            nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut
-            aliquid ex ea commodi consequatur? Quis autem vel eum iure
-            reprehenderit qui in ea voluptate velit esse quam nihil molestiae
-            consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla
-            pariatur?
-            <br />
-            <br />
-            At vero eos et accusamus et iusto odio dignissimos ducimus qui
-            blanditiis praesentium voluptatum deleniti atque corrupti quos
-            dolores et quas molestias excepturi sint occaecati cupiditate non
-            provident, similique sunt in culpa qui officia deserunt mollitia
-            animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis
-            est et expedita distinctio. Nam libero tempore, cum soluta nobis est
-            eligendi optio cumque nihil impedit quo minus id quod maxime placeat
-            facere possimus, omnis voluptas assumenda est, omnis dolor
-            repellendus. Temporibus autem quibusdam et aut officiis debitis aut
-            rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint
-            et molestiae non recusandae. Itaque earum rerum hic tenetur a
-            sapiente delectus, ut aut reiciendis voluptatibus maiores alias
-            consequatur aut perferendis doloribus asperiores repellat.
-          </Card>
-          <Card
-            title="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua."
-            thumbnail={heroImg}
-          >
-            {PLACEHOLDER_TEXT}
+          <Card title="- IMPORTANT ANNOUNCEMENT -">
+            <p>
+              We regret to inform you that Fanimaid Cafe has been formally cut
+              from FanimeCon 2027 programming due to restructuring within
+              FanimeCon’s leadership.
+            </p>
+            <p>
+              We would like to extend our heartfelt thanks to our longtime fans
+              and supporters. We have made so many precious memories, and truly
+              cherished our time with you. While Fanime has been our home for
+              the last 19 years, it is our community of treasured Goshujinsama
+              and maids that made Fanimaid Cafe what it was.
+            </p>
+            <p>
+              That’s why we won't let this be goodbye. Instead, we’re starting a
+              new chapter for our 20th anniversary year. The former Fanimaids
+              are launching a new, fully independent project: Atsumare Maid
+              Cafe!
+            </p>
+            <p>
+              It is only thanks to your long time support that Fanimaid grew to
+              the community it is today, and we need your support now more than
+              ever. We look forward to welcoming you home in our next chapter!
+            </p>
+            <p>
+              Sincerely,
+              <br />
+              Atsumare Maid Cafe Staff
+            </p>
+            <p>
+              For business inquiries please email{" "}
+              <a href="mailto:atsumaid@gmail.com">atsumaid@gmail.com</a>
+            </p>
           </Card>
         </div>
       </div>

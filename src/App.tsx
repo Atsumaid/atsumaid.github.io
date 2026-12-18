@@ -1,12 +1,12 @@
 import "./App.css";
 import { Footer } from "./components/Footer";
-import { NavBar } from "./components/NavBar";
+// import { NavBar } from "./components/NavBar";
 import { Index } from "./pages/Index";
 
 function App() {
   return (
     <>
-      <NavBar />
+      {/* <NavBar /> */}
       <Index />
       <Footer />
     </>
