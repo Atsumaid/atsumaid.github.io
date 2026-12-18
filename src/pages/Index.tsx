@@ -11,6 +11,7 @@ import { Card } from "../components/Card";
 
 export const Index = () => {
   const message = "❤ お帰りなさいませ、ご主人様、お嬢様！";
+  const marqueeCopies = 10;
   return (
     <>
       <div className="hero">
@@ -40,9 +41,12 @@ export const Index = () => {
       </div>
       <div className="marquee-background">
         <div className="marquee-container">
-          <h2 className="marquee-scroll">
-            {Array.from({ length: 10 }, (_, i) => (
-              <span key={i} aria-hidden="true" style={{ width: "461px" }}>
+          <h2
+            className="marquee-scroll"
+            style={{ "--copies": marqueeCopies } as React.CSSProperties}
+          >
+            {Array.from({ length: marqueeCopies }, (_, i) => (
+              <span key={i} aria-hidden="true">
                 {message}
               </span>
             ))}

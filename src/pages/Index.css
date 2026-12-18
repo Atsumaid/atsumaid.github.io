@@ -87,8 +87,10 @@
   0% {
     transform: translateX(0px);
   }
+  /* The strip is --copies identical copies, so this is exactly one copy's
+     width, whatever width the phone's font gives the text. */
   100% {
-    transform: translateX(-461px);
+    transform: translateX(calc(-100% / var(--copies)));
   }
 }
 
@@ -101,8 +103,7 @@
   align-items: center;
 }
 .marquee-container {
-  width: max-content;
-  margin: auto;
+  width: 100%;
   overflow: hidden;
 }
 
@@ -111,11 +112,18 @@
   display: flex;
   flex-shrink: 0;
   width: max-content;
-  margin-right: -463px;
   animation-name: marquee-scroll;
   animation-duration: 10s;
   animation-iteration-count: infinite;
   animation-timing-function: linear;
+}
+
+/* Each copy sizes to its own text and never wraps: the Japanese falls back to
+   a system font, and on phones that font is wider than on desktop. */
+.marquee-scroll span {
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding-right: 0.5em;
 }
 
 .marquee-scroll:hover {
