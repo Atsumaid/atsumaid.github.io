@@ -1,11 +1,11 @@
 import "./Index.css";
-import heroImg from "../assets/hero.png";
+import heroImg from "../assets/hero.webp";
 import logoImg from "../assets/logo.svg";
 import logoSquareImg from "../assets/logo_square.svg";
-import performancesImg from "../assets/img/performances.png";
-import gamesImg from "../assets/img/games.png";
-import refreshmentsImg from "../assets/img/refreshments.png";
-import stampcardImg from "../assets/img/stampcard.png";
+import performancesImg from "../assets/img/performances.webp";
+import gamesImg from "../assets/img/games.webp";
+import refreshmentsImg from "../assets/img/refreshments.webp";
+import stampcardImg from "../assets/img/stampcard.webp";
 import { Polaroid } from "../components/Polaroid";
 import { Card } from "../components/Card";
 
