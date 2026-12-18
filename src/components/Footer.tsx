@@ -12,6 +12,8 @@ export const Footer = () => {
             Follow us on our socials!
             <br />
             #atsumaid
+            <br />
+            #moemovingday
           </h3>
           <div className="row">
             <a href="https://facebook.com/atsumaid" target="_blank">
@@ -21,7 +23,7 @@ export const Footer = () => {
               <img src={igImg} height="48" width="48" />
             </a>
             <a href="https://www.youtube.com/@atsumaid" target="_blank">
-              <img src={ytImg} height="48" width="48" />
+              <img src={ytImg} height="60" width="60" />
             </a>
           </div>
         </div>
